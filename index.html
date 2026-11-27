@@ -1,0 +1,1577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSPL website</title>
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        rajdhani: ['Rajdhani', 'sans-serif'],
+                        space: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/custom.css" />
+</head>
+
+<body class="m-0 overflow-x-hidden font-rajdhani text-[#081426]">
+
+    <!-- ======================================
+         TOP HEADER
+    ======================================= -->
+
+    <header
+        class="relative z-[100] flex h-[83px] w-full items-center border-y border-[#d5d9df] border-t-[#e5e7eb] bg-white max-md:h-[70px]">
+
+        <!-- Logo -->
+        <div
+            class="flex h-full w-[235px] shrink-0 items-center justify-center border-r border-[#d5d9df] max-[1400px]:w-[210px] max-md:w-[190px] max-md:justify-start max-md:border-r-0 max-md:pl-[15px] max-[480px]:w-[165px] max-[480px]:pl-[10px]">
+
+            <a href="#" class="block h-[59px] w-[202px] max-md:h-[52px] max-md:w-[178px] max-[480px]:w-[150px]">
+
+                <img src="images/logo.png" alt="ITecho Software Company" class="h-full w-full object-contain">
+
+            </a>
+
+        </div>
+
+
+        <!-- Contact Information -->
+        <div class="hidden h-full items-center lg:flex">
+
+            <!-- Support -->
+            <div class="flex h-full w-[188px] shrink-0 items-center gap-3 whitespace-nowrap pl-5">
+
+                <div
+                    class="flex h-[43px] w-[43px] shrink-0 items-center justify-center rounded-[9px] bg-[#071426] text-[16px] text-white">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div>
+                    <h4 class="text-[17px] font-semibold leading-5 text-[#071426]">
+                        24/ Support
+                    </h4>
+
+                    <p class="mt-[3px] text-[15px] font-medium leading-[21px] text-[#293648]">
+                        +1.809.659.8654
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Email -->
+            <div class="flex h-full w-[228px] shrink-0 items-center gap-3 whitespace-nowrap pl-5">
+
+                <div
+                    class="flex h-[43px] w-[43px] shrink-0 items-center justify-center rounded-[9px] bg-[#071426] text-[16px] text-white">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                    <h4 class="text-[17px] font-semibold leading-5 text-[#071426]">
+                        Our Email
+                    </h4>
+
+                    <p class="mt-[3px] text-[15px] font-medium leading-[21px] text-[#293648]">
+                        yourdomain@gmail.com
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Location -->
+            <div class="hidden h-full items-center gap-3 whitespace-nowrap pl-5 2xl:flex">
+
+                <div
+                    class="flex h-[43px] w-[43px] shrink-0 items-center justify-center rounded-[9px] bg-[#071426] text-[16px] text-white">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <h4 class="text-[17px] font-semibold leading-5 text-[#071426]">
+                        Location
+                    </h4>
+
+                    <p class="mt-[3px] text-[15px] font-medium leading-[21px] text-[#293648]">
+                        Graaf Florisstraat 22-A, 3021 CH Rotterdam
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Social Links -->
+        <div class="ml-auto hidden h-full items-center justify-center gap-6 px-5 2xl:flex">
+
+            <a href="#" aria-label="Facebook"
+                class="text-[15px] text-[#081426] transition-colors duration-300 hover:text-[#115af5]">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#" aria-label="X"
+                class="text-[15px] text-[#081426] transition-colors duration-300 hover:text-[#115af5]">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+            <a href="#" aria-label="LinkedIn"
+                class="text-[15px] text-[#081426] transition-colors duration-300 hover:text-[#115af5]">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram"
+                class="text-[15px] text-[#081426] transition-colors duration-300 hover:text-[#115af5]">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+
+        <!-- Language -->
+        <div
+            class="ml-auto flex h-full w-[174px] shrink-0 items-center justify-center gap-[13px] border-l border-[#d5d9df] font-sans text-[15px] text-[#777777] 2xl:ml-0 max-[1400px]:w-[120px] max-md:h-[69px] max-md:w-[110px] max-md:gap-2 max-md:text-[13px] max-[480px]:w-[95px]">
+
+            <span class="flex h-[13px] w-[19px] items-center justify-center bg-[#006a4e]">
+                <span class="h-2 w-2 rounded-full bg-[#f42a41]"></span>
+            </span>
+
+            <span>Bangla</span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ======================================
+         NAVIGATION BAR
+    ======================================= -->
+
+    <nav class="relative z-[90] h-[87px] bg-white max-md:h-[72px]">
+
+        <div
+            class="mx-auto flex h-full w-[min(1260px,calc(100%-40px))] items-center justify-between max-md:w-[calc(100%-30px)]">
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuToggle" aria-label="Open menu" aria-expanded="false"
+                class="hidden border-0 bg-transparent text-[23px] text-[#071426] max-md:block">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <!-- Navigation Menu -->
+            <ul id="navMenu"
+                class="hidden list-none items-center gap-[27px] md:flex max-md:absolute max-md:left-0 max-md:top-[72px] max-md:z-[100] max-md:w-full max-md:flex-col max-md:items-start max-md:gap-5 max-md:bg-white max-md:p-5 max-md:shadow-[0_10px_20px_rgba(0,0,0,0.08)]">
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        Services
+                        <i class="fa-solid fa-chevron-down text-[12px]"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        Blog
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        Contact us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                        class="flex items-center gap-[7px] font-sans text-[15px] font-semibold text-[#080808] transition-colors duration-300 hover:text-[#125af5]">
+                        Career
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- Right Navigation -->
+            <div class="flex items-center gap-[10px] max-md:gap-[7px]">
+
+
+                <!-- Search -->
+                <button id="searchToggle" aria-label="Search"
+                    class="relative flex h-[51px] w-[51px] items-center justify-center rounded-full border-0 bg-[#f0f0fc] text-[19px] text-[#364153] transition-colors duration-300 hover:bg-[#e1e5ff] hover:text-[#105bf5] max-md:h-[42px] max-md:w-[42px] max-md:text-[16px]">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+
+                <!-- Cart -->
+                <button aria-label="Cart"
+                    class="relative flex h-[51px] w-[51px] items-center justify-center rounded-full border-0 bg-[#f0f0fc] text-[19px] text-[#364153] transition-colors duration-300 hover:bg-[#e1e5ff] hover:text-[#105bf5] max-md:h-[42px] max-md:w-[42px] max-md:text-[16px]">
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span
+                        class="absolute -right-[7px] -top-3 flex h-6 w-6 items-center justify-center rounded-full bg-[#105bf5] font-sans text-[12px] font-bold text-white">
+                        0
+                    </span>
+                </button>
+
+
+                <!-- Quote Button -->
+                <a href="#"
+                    class="flex h-[52px] w-[214px] items-center justify-between overflow-hidden rounded-[12px] bg-[#105bf5] pl-[39px] text-[16px] font-bold text-white transition-colors duration-300 hover:bg-[#0649d6] max-md:h-[43px] max-md:w-12 max-md:justify-center max-md:pl-0">
+
+                    <span class="max-md:hidden">
+                        Get A Quote
+                    </span>
+
+                    <span
+                        class="flex h-[52px] w-[51px] items-center justify-center text-[19px] max-md:h-[43px] max-md:w-12">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Search Box -->
+        <div id="searchBox"
+            class="absolute right-5 top-full z-[110] hidden w-[min(310px,calc(100vw-24px))] rounded-lg bg-white p-3 shadow-[0_10px_35px_rgba(0,0,0,0.12)] md:right-[max(calc((100%-1260px)/2),20px)]">
+
+            <form action="#" class="flex h-11 border border-[#e1e4e9]">
+
+                <input type="search" placeholder="Search here..."
+                    class="w-full border-0 px-3 font-sans text-sm outline-none">
+
+                <button type="submit" class="w-12 shrink-0 border-0 bg-[#105bf5] text-white">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ======================================
+         HERO SECTION
+    ======================================= -->
+
+    <section
+        class="relative h-[calc(100vh-170px)] min-h-[650px] w-full overflow-hidden bg-[#111633] max-md:h-auto max-md:min-h-[690px]">
+
+
+        <!-- Background Photo -->
+        <div class="absolute right-0 top-0 z-[1] h-full w-[800px] bg-cover bg-center bg-no-repeat max-[1400px]:w-[46%] max-md:w-full max-md:opacity-[0.52]"
+            style="background-image: url('assets/hero.jpg');"></div>
+
+
+        <!-- Dark Overlay -->
+        <div
+            class="absolute inset-0 z-[2] bg-[linear-gradient(90deg,#111633_0%,rgba(17,22,51,0.99)_20%,rgba(17,22,51,0.94)_34%,rgba(17,22,51,0.78)_46%,rgba(17,22,51,0.35)_57%,rgba(17,22,51,0.04)_73%,transparent_100%)] max-md:bg-[linear-gradient(90deg,rgba(17,22,51,0.98),rgba(17,22,51,0.76))]">
+        </div>
+
+
+        <!-- Hero Container -->
+        <div class="relative z-[5] mx-auto h-full w-[min(1260px,calc(100%-40px))] max-md:w-[calc(100%-40px)]">
+
+            <div class="pt-[116px] max-[1100px]:pt-[130px] max-md:pt-[110px] max-[480px]:pt-[90px]">
+
+
+                <!-- Welcome Badge -->
+                <div
+                    class="flex h-10 w-fit items-center gap-[9px] rounded-[30px] border border-white/30 px-[19px] text-[17px] font-bold text-white max-md:h-9 max-md:text-[14px]">
+
+                    <span class="h-[10px] w-[10px] rounded-full bg-white"></span>
+
+                    Welcome To Our Company
+
+                </div>
+
+
+                <!-- Main Heading -->
+                <h1
+                    class="mt-[19px] flex w-fit flex-col text-[108px] leading-[0.94] tracking-[-1.8px] text-white max-[1400px]:text-[92px] max-[1100px]:text-[78px] max-md:mt-6 max-md:text-[clamp(48px,10vw,72px)] max-md:leading-[0.98] max-md:tracking-[-1px] max-[480px]:text-[clamp(43px,10.5vw,55px)]">
+
+                    <span class="font-bold">
+                        Smart IT and
+                    </span>
+
+                    <span class="font-bold">
+                        Solutions with
+                    </span>
+
+                    <span class="font-light underline decoration-[1px] underline-offset-[3px]">
+                        Professionals
+                    </span>
+
+                </h1>
+
+
+                <!-- Hero Buttons -->
+                <div
+                    class="mt-[43px] flex items-center gap-[23px] max-md:mt-[35px] max-md:flex-wrap max-md:gap-3 max-[480px]:flex-col max-[480px]:items-start">
+
+
+                    <!-- Discover More -->
+                    <a href="#"
+                        class="flex h-[54px] w-[229px] items-center justify-between overflow-hidden rounded-[12px] bg-[#105bf5] text-[16px] font-bold text-white transition-colors duration-300 hover:bg-[#0649d6] max-md:h-[50px] max-md:w-[210px] max-md:text-[14px]">
+
+                        <span class="flex-1 text-center">
+                            Discover More
+                        </span>
+
+                        <span class="flex h-full w-[51px] items-center justify-center text-[17px]">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+
+                    <!-- Our Services -->
+                    <a href="#"
+                        class="flex h-[54px] w-[223px] items-center justify-between overflow-hidden rounded-[12px] border border-white bg-transparent text-[16px] font-bold text-white transition-colors duration-300 hover:bg-white hover:text-[#111633] max-md:h-[50px] max-md:w-[210px] max-md:text-[14px]">
+
+                        <span class="flex-1 text-center">
+                            Our Services
+                        </span>
+
+                        <span class="flex h-full w-[51px] items-center justify-center text-[17px]">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Circle Decoration -->
+        <div
+            class="absolute left-[48.2%] top-[80.7%] z-[5] flex h-8 w-8 items-center justify-center rounded-full border border-[#d3c07b]/80 max-[1400px]:hidden">
+
+            <span class="h-1 w-1 rounded-full bg-[#d3c07b]"></span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+     ABOUT COMPANY SECTION
+=========================================== -->
+
+    <section class="relative isolate min-h-[800px] overflow-hidden bg-[#f3f5f7] px-5 py-[50px] sm:px-8 lg:px-10">
+
+        <!-- Right Circuit Decoration -->
+        <!-- <img
+        src="images/about-circuit.jpg"
+        alt=""
+        aria-hidden="true"
+        class="pointer-events-none absolute right-0 top-0 z-[-1] h-[385px] w-[183px] object-cover opacity-60 max-md:opacity-25"
+    > -->
+
+        <div
+            class="mx-auto grid max-w-[1260px] grid-cols-1 items-start gap-16 lg:grid-cols-2 lg:gap-16 2xl:grid-cols-[548px_minmax(0,1fr)] 2xl:gap-[144px]">
+
+            <!-- ==================================
+             LEFT SIDE IMAGE COMPOSITION
+        =================================== -->
+
+            <div class="relative mx-auto mb-[105px] aspect-[548/526] w-full max-w-[548px] lg:mx-0 lg:mb-0">
+
+                <!-- Main Image -->
+                <div class="absolute inset-0 overflow-hidden rounded-[11px]">
+
+                    <img src="images/about-main.jpg" alt="IT professional working with technology"
+                        class="h-full w-full object-cover">
+
+                </div>
+
+
+                <!-- Small Blue Dot Decoration -->
+                <div class="absolute -bottom-[35px] left-0 grid grid-cols-10 gap-[9px]">
+
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+                    <span class="h-[3px] w-[3px] rounded-full bg-[#60a5fa]"></span>
+
+                </div>
+
+
+                <!-- Thumbnail White Frame -->
+                <div
+                    class="absolute left-[52.5%] top-[56.3%] z-10 aspect-[348/338] w-[63.5%] rounded-[12px] bg-white p-[14px] shadow-[0_5px_25px_rgba(0,0,0,0.04)] sm:p-[14px]">
+
+                    <!-- Video Thumbnail -->
+                    <div class="group relative h-full w-full overflow-hidden rounded-[11px]">
+
+                        <img src="images/about-video-thumb.jpg" alt="Watch our company introduction"
+                            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Play Button -->
+                        <button type="button" id="aboutVideoPlay" data-youtube-id="uJUN2WCrxuU"
+                            aria-label="Play company introduction video"
+                            class="absolute left-1/2 top-1/2 z-20 flex h-[65px] w-[65px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#105bf5] text-white shadow-lg transition-all duration-300 hover:scale-110 hover:bg-[#0649d6] focus:outline-none focus:ring-4 focus:ring-blue-300/60">
+                            <i class="fa-solid fa-play ml-1 text-[17px]"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+             RIGHT SIDE CONTENT
+        =================================== -->
+
+            <div class="relative z-10 w-full">
+
+                <!-- About Badge -->
+                <div
+                    class="flex h-[47px] w-fit items-center gap-[9px] rounded-full border border-[#cbdcff] px-5 text-[17px] font-bold text-[#105bf5]">
+
+                    <span class="h-[10px] w-[10px] rounded-full bg-[#105bf5]"></span>
+
+                    About Company
+
+                </div>
+
+
+                <!-- Heading -->
+                <h2
+                    class="mt-[23px] max-w-[610px] font-rajdhani text-[48px] font-bold leading-[1.24] tracking-[-0.5px] text-[#081426] sm:text-[50px] lg:text-[44px] xl:text-[48px]">
+
+                    Get Exclusive It Solutions &amp;
+                    Services With ITzen
+
+                </h2>
+
+
+                <!-- Description -->
+                <p class="mt-[29px] max-w-[610px] font-space text-[15px] font-medium leading-[26px] text-[#566170]">
+
+                    Our e-commerce solutions are designed to create seamless online shopping experiences. From
+                    user-friendly website design to secure payment processing and inventory management.
+
+                </p>
+
+
+                <!-- Feature List + Experience Circle -->
+                <div class="mt-[30px] flex items-center justify-between gap-5 sm:gap-8">
+
+                    <!-- Feature List -->
+                    <div class="flex flex-col gap-[21px]">
+
+                        <div class="flex items-center gap-[8px] font-space text-[15px] font-medium text-[#566170]">
+
+                            <i class="fa-solid fa-check text-[20px] text-[#105bf5]"></i>
+
+                            <span>300+ Transparency</span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] font-space text-[15px] font-medium text-[#566170]">
+
+                            <i class="fa-solid fa-check text-[20px] text-[#105bf5]"></i>
+
+                            <span>Collaborative Environment</span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] font-space text-[15px] font-medium text-[#566170]">
+
+                            <i class="fa-solid fa-check text-[20px] text-[#105bf5]"></i>
+
+                            <span>Application Development</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Experience Circle -->
+                    <div
+                        class="flex h-[160px] w-[160px] shrink-0 flex-col items-center justify-center rounded-full bg-[#105bf5] text-center text-white max-sm:h-[120px] max-sm:w-[120px]">
+
+                        <strong class="font-space text-[46px] font-bold leading-none max-sm:text-[34px]">
+                            24+
+                        </strong>
+
+                        <span class="mt-[11px] font-space text-[14px] font-semibold max-sm:text-[11px]">
+                            Years Experience
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Second Description -->
+                <p class="mt-[20px] max-w-[610px] font-space text-[15px] font-semibold leading-[26px] text-[#566170]">
+
+                    From user-friendly website design to secure payment for that processing and inventory management.
+
+                </p>
+
+
+                <!-- Bottom Action Area -->
+                <div class="mt-[40px] flex flex-wrap items-center gap-[16px]">
+
+                    <!-- Two Connected Button Parts -->
+                    <div class="inline-flex h-[54px] shrink-0 overflow-hidden rounded-[12px] bg-[#105bf5] shadow-sm">
+
+                        <!-- Discover More -->
+                        <a href="#"
+                            class="flex w-[183px] items-center justify-center bg-[#105bf5] font-rajdhani text-[17px] font-bold text-white transition-colors duration-300 hover:bg-[#0649d6]">
+                            Discover More
+                        </a>
+
+                        <!-- Arrow Button -->
+                        <a href="#" aria-label="Discover more"
+                            class="flex w-[52px] items-center justify-center border-l border-white/20 bg-[#105bf5] text-[18px] text-white transition-colors duration-300 hover:bg-[#0649d6]">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- CEO Profile -->
+                    <div class="flex items-center gap-[13px]">
+
+                        <img src="images/about-ceo.jpg" alt="William Jekson"
+                            class="h-[67px] w-[67px] shrink-0 rounded-full object-cover">
+
+                        <div class="whitespace-nowrap">
+
+                            <h4 class="font-rajdhani text-[17px] font-bold text-[#081426]">
+                                William Jekson
+                            </h4>
+
+                            <p class="mt-[3px] font-space text-[14px] font-medium text-[#566170]">
+                                CEO, of Vutech
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+         SERVICES SECTION
+    =========================================== -->
+
+    <section class="relative min-h-screen w-full overflow-hidden  bg-[#0d1b60] px-5 pb-16 pt-[20px] sm:px-8 lg:px-10">
+
+
+        <!-- ======================================
+             SECTION HEADER
+        ======================================= -->
+
+        <div class="mx-auto flex max-w-[1260px] flex-col items-center text-center">
+
+
+            <!-- Badge -->
+            <div class="flex h-[38px] items-center gap-[9px] rounded-full border border-white/15 px-[19px]">
+
+                <span class="h-[9px] w-[9px] rounded-full bg-white"></span>
+
+                <span class="font-rajdhani text-[16px] font-bold text-white">
+                    Service We Provide
+                </span>
+
+            </div>
+
+
+            <!-- Heading -->
+            <h2
+                class="mt-[16px] max-w-[650px] font-rajdhani text-[44px] font-bold leading-[1.28] text-white max-md:text-[36px] max-sm:text-[30px]">
+
+                Discover IT Auditing and
+                <br class="hidden sm:block">
+                Business Services
+
+            </h2>
+
+        </div>
+
+
+
+        <!-- ======================================
+             SERVICES CARD GRID
+        ======================================= -->
+
+        <div class="mx-auto mt-[56px] grid max-w-[1260px] grid-cols-1 gap-[22px] sm:grid-cols-2 xl:grid-cols-4">
+
+
+            <!-- ==================================
+                 CARD 01 - STREAMLINED APPS
+            =================================== -->
+
+            <div
+                class="group flex min-w-0 flex-col rounded-[12px] border border-[#56618c] bg-[#263574] p-[11px] transition-all duration-300 hover:-translate-y-1 hover:border-[#7791ed] hover:shadow-[0_12px_35px_rgba(0,0,0,0.18)]">
+
+
+                <!-- Image Wrapper -->
+                <div class="relative h-[238px] w-full shrink-0 overflow-hidden rounded-[11px] max-sm:h-[220px]">
+
+                    <img src="images/service-1.png" alt="Streamlined Apps"
+                        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+
+                    <!-- Icon Box -->
+                    <div
+                        class="absolute bottom-[14px] right-[10px] flex h-[80px] w-[82px] items-center justify-center rounded-[11px] bg-[#105bf5] text-white max-sm:h-[68px] max-sm:w-[70px]">
+
+                        <i class="fa-solid fa-window-restore text-[36px] max-sm:text-[29px]"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card Content -->
+                <div class="flex flex-1 flex-col px-[15px] pb-[15px] pt-[25px]">
+
+
+                    <!-- Title -->
+                    <h3 class="font-rajdhani text-[21px] font-bold leading-[26px] text-white">
+                        Streamlined Apps
+                    </h3>
+
+
+                    <!-- Description -->
+                    <p class="mt-[15px] min-h-[75px] font-space text-[14px] font-medium leading-[24px] text-[#c0c9e3]">
+
+                        Every number tells a story We analyze your data to uncover patterns and highlight for solutions.
+
+                    </p>
+
+
+                    <!-- Divider -->
+                    <div class="mt-[15px] border-t border-[#8b96b9]/70"></div>
+
+
+                    <!-- Bank Cost -->
+                    <h4 class="mt-[26px] font-rajdhani text-[16px] font-bold text-white">
+                        Bank Cost
+                    </h4>
+
+
+                    <!-- Features -->
+                    <div class="mt-[14px] flex flex-wrap items-center gap-x-[15px] gap-y-2">
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Strategy
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Management System
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 CARD 02 - UIUX DESIGN
+            =================================== -->
+
+            <div
+                class="group flex min-w-0 flex-col rounded-[12px] border border-[#56618c] bg-[#263574] p-[11px] transition-all duration-300 hover:-translate-y-1 hover:border-[#7791ed] hover:shadow-[0_12px_35px_rgba(0,0,0,0.18)]">
+
+
+                <!-- Image Wrapper -->
+                <div class="relative h-[238px] w-full shrink-0 overflow-hidden rounded-[11px] max-sm:h-[220px]">
+
+                    <img src="images/service-2.png" alt="UIUX Design"
+                        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+
+                    <!-- Icon Box -->
+                    <div
+                        class="absolute bottom-[14px] right-[10px] flex h-[80px] w-[82px] items-center justify-center rounded-[11px] bg-[#105bf5] text-white max-sm:h-[68px] max-sm:w-[70px]">
+
+                        <i class="fa-solid fa-pen-ruler text-[36px] max-sm:text-[29px]"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card Content -->
+                <div class="flex flex-1 flex-col px-[15px] pb-[15px] pt-[25px]">
+
+
+                    <!-- Title -->
+                    <h3 class="font-rajdhani text-[21px] font-bold leading-[26px] text-white">
+                        UIUX Design
+                    </h3>
+
+
+                    <!-- Description -->
+                    <p class="mt-[15px] min-h-[75px] font-space text-[14px] font-medium leading-[24px] text-[#c0c9e3]">
+
+                        Every number tells a story We analyze your data to uncover patterns and highlight for solutions.
+
+                    </p>
+
+
+                    <!-- Divider -->
+                    <div class="mt-[15px] border-t border-[#8b96b9]/70"></div>
+
+
+                    <!-- Bank Cost -->
+                    <h4 class="mt-[26px] font-rajdhani text-[16px] font-bold text-white">
+                        Bank Cost
+                    </h4>
+
+
+                    <!-- Features -->
+                    <div class="mt-[14px] flex flex-wrap items-center gap-x-[15px] gap-y-2">
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Strategy
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Management System
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 CARD 03 - IT MANAGEMENT
+            =================================== -->
+
+            <div
+                class="group flex min-w-0 flex-col rounded-[12px] border border-[#56618c] bg-[#263574] p-[11px] transition-all duration-300 hover:-translate-y-1 hover:border-[#7791ed] hover:shadow-[0_12px_35px_rgba(0,0,0,0.18)]">
+
+
+                <!-- Image Wrapper -->
+                <div class="relative h-[238px] w-full shrink-0 overflow-hidden rounded-[11px] max-sm:h-[220px]">
+
+                    <img src="images/service-3.png" alt="IT Management"
+                        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+
+                    <!-- Icon Box -->
+                    <div
+                        class="absolute bottom-[14px] right-[10px] flex h-[80px] w-[82px] items-center justify-center rounded-[11px] bg-[#105bf5] text-white max-sm:h-[68px] max-sm:w-[70px]">
+
+                        <i class="fa-solid fa-folder-open text-[36px] max-sm:text-[29px]"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card Content -->
+                <div class="flex flex-1 flex-col px-[15px] pb-[15px] pt-[25px]">
+
+
+                    <!-- Title -->
+                    <h3 class="font-rajdhani text-[21px] font-bold leading-[26px] text-white">
+                        IT Management
+                    </h3>
+
+
+                    <!-- Description -->
+                    <p class="mt-[15px] min-h-[75px] font-space text-[14px] font-medium leading-[24px] text-[#c0c9e3]">
+
+                        Every number tells a story We analyze your data to uncover patterns and highlight for solutions.
+
+                    </p>
+
+
+                    <!-- Divider -->
+                    <div class="mt-[15px] border-t border-[#8b96b9]/70"></div>
+
+
+                    <!-- Bank Cost -->
+                    <h4 class="mt-[26px] font-rajdhani text-[16px] font-bold text-white">
+                        Bank Cost
+                    </h4>
+
+
+                    <!-- Features -->
+                    <div class="mt-[14px] flex flex-wrap items-center gap-x-[15px] gap-y-2">
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Strategy
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Management System
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+                 CARD 04 - MARKETING STRATEGY
+            =================================== -->
+
+            <div
+                class="group flex min-w-0 flex-col rounded-[12px] border border-[#56618c] bg-[#263574] p-[11px] transition-all duration-300 hover:-translate-y-1 hover:border-[#7791ed] hover:shadow-[0_12px_35px_rgba(0,0,0,0.18)]">
+
+
+                <!-- Image Wrapper -->
+                <div class="relative h-[238px] w-full shrink-0 overflow-hidden rounded-[11px] max-sm:h-[220px]">
+
+                    <img src="images/service-4.png" alt="Marketing Strategy"
+                        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+
+                    <!-- Icon Box -->
+                    <div
+                        class="absolute bottom-[14px] right-[10px] flex h-[80px] w-[82px] items-center justify-center rounded-[11px] bg-[#105bf5] text-white max-sm:h-[68px] max-sm:w-[70px]">
+
+                        <i class="fa-solid fa-window-maximize text-[36px] max-sm:text-[29px]"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card Content -->
+                <div class="flex flex-1 flex-col px-[15px] pb-[15px] pt-[25px]">
+
+
+                    <!-- Title -->
+                    <h3 class="font-rajdhani text-[21px] font-bold leading-[26px] text-white">
+                        Marketing Strategy
+                    </h3>
+
+
+                    <!-- Description -->
+                    <p class="mt-[15px] min-h-[75px] font-space text-[14px] font-medium leading-[24px] text-[#c0c9e3]">
+
+                        Every number tells a story We analyze your data to uncover patterns and highlight for solutions.
+
+                    </p>
+
+
+                    <!-- Divider -->
+                    <div class="mt-[15px] border-t border-[#8b96b9]/70"></div>
+
+
+                    <!-- Bank Cost -->
+                    <h4 class="mt-[26px] font-rajdhani text-[16px] font-bold text-white">
+                        Bank Cost
+                    </h4>
+
+
+                    <!-- Features -->
+                    <div class="mt-[14px] flex flex-wrap items-center gap-x-[15px] gap-y-2">
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Strategy
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-[8px] whitespace-nowrap">
+
+                            <i class="fa-solid fa-check text-[16px] text-white"></i>
+
+                            <span class="font-space text-[14px] font-semibold text-white">
+                                Management System
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+     TESTIMONIAL SECTION
+=========================================== -->
+
+    <section class="w-full overflow-hidden bg-white px-5 pb-[45px] pt-[44px] sm:px-8 lg:px-10">
+
+        <!-- SECTION HEADER -->
+        <div class="mx-auto flex max-w-[1260px] flex-col items-center text-center">
+
+            <!-- Badge -->
+            <div class="flex h-[45px] items-center gap-[10px] rounded-full border border-[#d2d8e1] px-[22px]">
+
+                <span class="h-[11px] w-[11px] rounded-full bg-[#145bf5]"></span>
+
+                <span class="font-rajdhani text-[18px] font-bold text-[#145bf5]">
+                    Reliable Review Data
+                </span>
+
+            </div>
+
+
+            <!-- Heading -->
+            <h2
+                class="mt-[25px] font-rajdhani text-[52px] font-bold leading-[1.28] tracking-[-0.5px] text-[#081426] max-md:text-[42px] max-sm:text-[34px]">
+
+                Explore Client Reviews
+
+                <br>
+
+                On Recent Projects
+
+            </h2>
+
+        </div>
+
+
+
+        <!-- ======================================
+         TESTIMONIAL SLIDER
+         No arrows / No dots
+    ======================================= -->
+
+        <div id="testimonialViewport" class="mx-auto mt-[75px] max-w-[1260px] overflow-x-hidden pb-[53px]"
+            aria-label="Client testimonials">
+
+            <!-- Slider Track -->
+            <div id="testimonialTrack"
+                class="flex items-stretch gap-4 transition-transform duration-700 ease-in-out sm:gap-6 xl:gap-[34px]"
+                aria-live="off">
+                <!-- Cards are generated from the template below -->
+            </div>
+
+        </div>
+
+
+
+        <!-- ======================================
+         TESTIMONIAL CARD TEMPLATE
+    ======================================= -->
+
+        <template id="testimonialCardTemplate">
+
+            <article data-review-card data-hovered="false" tabindex="0"
+                class="group relative mb-[49px] flex min-h-[459px] basis-full shrink-0 flex-col rounded-[14px] bg-[#f3f5f7] px-[36px] pb-[36px] pt-[37px] transition-colors duration-300 data-[hovered=true]:bg-[#145bf5] data-[hovered=true]:shadow-[0_10px_22px_rgba(20,91,245,0.15)] sm:basis-[calc((100%-24px)/2)] xl:basis-[calc((100%-68px)/3)] max-sm:px-[25px] max-sm:pt-[30px]">
+
+                <!-- Card Bottom Triangle -->
+                <span
+                    class="absolute -bottom-[49px] left-[136px] h-[50px] w-[50px] [clip-path:polygon(0_0,100%_0,0_100%)] bg-[#f3f5f7] transition-colors duration-300 group-data-[hovered=true]:bg-[#145bf5] max-sm:left-[90px]"></span>
+
+
+                <!-- Top Row: Stars and Quote -->
+                <div class="flex items-center justify-between">
+
+                    <!-- Star Rating -->
+                    <div class="flex items-center gap-[8px]">
+
+                        <span class="flex h-[32px] w-[32px] items-center justify-center rounded-[6px] bg-white">
+                            <i class="fa-solid fa-star text-[20px] text-[#ffca05]"></i>
+                        </span>
+
+                        <span class="flex h-[32px] w-[32px] items-center justify-center rounded-[6px] bg-white">
+                            <i class="fa-solid fa-star text-[20px] text-[#ffca05]"></i>
+                        </span>
+
+                        <span class="flex h-[32px] w-[32px] items-center justify-center rounded-[6px] bg-white">
+                            <i class="fa-solid fa-star text-[20px] text-[#ffca05]"></i>
+                        </span>
+
+                        <span class="flex h-[32px] w-[32px] items-center justify-center rounded-[6px] bg-white">
+                            <i class="fa-solid fa-star text-[20px] text-[#ffca05]"></i>
+                        </span>
+
+                        <span class="flex h-[32px] w-[32px] items-center justify-center rounded-[6px] bg-white">
+                            <i class="fa-solid fa-star text-[20px] text-[#ffca05]"></i>
+                        </span>
+
+                    </div>
+
+
+                    <!-- Quote Icon -->
+                    <i
+                        class="fa-solid fa-quote-right text-[32px] text-[#b7ceff] transition-colors duration-300 group-data-[hovered=true]:text-white"></i>
+
+                </div>
+
+
+
+                <!-- Review Text -->
+                <p data-review-text
+                    class="mt-[43px] min-h-[168px] font-space text-[17px] font-medium leading-[28px] text-[#596575] transition-colors duration-300 group-data-[hovered=true]:text-white max-sm:mt-[32px] max-sm:min-h-0 max-sm:text-[15px] max-sm:leading-[25px]">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour, or randomised words which don't look even words
+                    slightly believable some form, bywords which Ipsum available, but the majority have
+                </p>
+
+
+
+                <!-- Author Information -->
+                <div class="mt-auto flex items-center gap-[10px] pt-[35px]">
+
+                    <!-- Avatar -->
+                    <div
+                        class="flex h-[90px] w-[90px] shrink-0 items-center justify-center rounded-full bg-[#cbdcff] p-[10px] max-sm:h-[75px] max-sm:w-[75px] max-sm:p-[8px]">
+
+                        <img data-review-image src="images/reviewer.jpg" alt="Client"
+                            class="h-full w-full rounded-full object-cover">
+
+                    </div>
+
+
+                    <!-- Name and Designation -->
+                    <div class="min-w-0">
+
+                        <h3 data-review-name
+                            class="font-rajdhani text-[25px] font-bold leading-[30px] text-[#081426] transition-colors duration-300 group-data-[hovered=true]:text-white max-sm:text-[21px]">
+                            Abigayle Comedy
+                        </h3>
+
+                        <p data-review-role
+                            class="mt-[4px] font-space text-[17px] font-medium text-[#596575] transition-colors duration-300 group-data-[hovered=true]:text-white max-sm:text-[14px]">
+                            Developer
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </template>
+
+    </section>
+
+
+
+    <!-- ==========================================
+     TEAM MEMBERS SECTION
+=========================================== -->
+
+    <section class="relative w-full overflow-hidden bg-white px-5 pb-20 pt-[30px] sm:px-8 lg:px-10">
+
+        <div class="mx-auto max-w-[1260px]">
+
+            <!-- ==================================
+             SECTION HEADER
+        =================================== -->
+
+            <div class="relative grid grid-cols-1 gap-7 lg:grid-cols-2 lg:gap-10">
+
+                <!-- LEFT: Heading -->
+                <div>
+
+                    <!-- Badge -->
+                    <div
+                        class="inline-flex h-[40px] items-center gap-[9px] rounded-full border border-[#e0e8ff] px-[20px]">
+
+                        <span class="h-[10px] w-[10px] rounded-full bg-[#145bf5]"></span>
+
+                        <span class="font-rajdhani text-[17px] font-bold text-[#145bf5]">
+                            Meet with Our Team
+                        </span>
+
+                    </div>
+
+
+                    <!-- Title -->
+                    <h2
+                        class="mt-[21px] max-w-[570px] font-rajdhani text-[48px] font-bold leading-[1.25] tracking-[-0.4px] text-[#081426] sm:text-[50px] max-sm:text-[36px]">
+
+                        See Our IT Professional
+                        <br class="hidden sm:block">
+                        Staff For You
+
+                    </h2>
+
+                </div>
+
+
+                <!-- RIGHT: Description and CTA -->
+                <div class="flex flex-col items-start lg:items-end">
+
+                    <!-- See All Members Button -->
+                    <a href="members.html"
+                        class="group inline-flex h-[52px] items-center gap-[10px] rounded-full bg-[#105bf5] py-[5px] pl-[6px] pr-[19px] font-rajdhani text-[16px] font-bold text-white transition-all duration-300 hover:bg-[#0848d4] hover:shadow-[0_8px_22px_rgba(16,91,245,0.25)]">
+
+                        <!-- Arrow Circle -->
+                        <span
+                            class="flex h-[40px] w-[40px] items-center justify-center rounded-full bg-white text-[#105bf5] transition-transform duration-300 group-hover:translate-x-1">
+
+                            <i class="fa-solid fa-arrow-right text-[15px]"></i>
+
+                        </span>
+
+                        <span>
+                            See All Members
+                        </span>
+
+                    </a>
+
+
+                    <!-- Description -->
+                    <p
+                        class="mt-[30px] max-w-[620px] font-space text-[15px] font-medium leading-[26px] text-[#566170] lg:mt-[10px]">
+
+                        Since 1998, At Logisku, we specialize in delivering seamless transport and logistics solutions
+                        that empower your business. With a strong commitment to reliability, speed, and customer
+                        satisfaction.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================
+             TEAM MEMBERS GRID
+        =================================== -->
+
+            <div class="mt-[52px] grid grid-cols-1 gap-x-[24px] gap-y-[38px] sm:grid-cols-2 xl:grid-cols-4">
+
+
+                <!-- ==================================
+                 MEMBER 01
+            =================================== -->
+
+                <article class="team-card group min-w-0" data-hovered="false">
+
+                    <!-- Image Wrapper -->
+                    <div class="team-image relative aspect-[364/443] w-full overflow-hidden rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] rounded-br-[20px] bg-[#eef1f5] [clip-path:polygon(0_0,78%_0,100%_20%,100%_100%,0_100%)]"
+                        data-team-card>
+
+                        <img src="images/team-1.png" alt="William Smith"
+                            class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]">
+
+
+                        <!-- Social Icons -->
+                        <div
+                            class="team-social absolute bottom-[28px] left-1/2 z-10 flex -translate-x-1/2 translate-y-4 items-center gap-[8px] opacity-0 transition-all duration-300 group-data-[hovered=true]:translate-y-0 group-data-[hovered=true]:opacity-100">
+
+                            <a href="#" aria-label="Facebook"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+
+                            <a href="#" aria-label="Twitter"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Member Information -->
+                    <div class="mt-[25px]">
+
+                        <h3 class="font-rajdhani text-[23px] font-bold leading-[28px] text-[#081426]">
+                            William Smith
+                        </h3>
+
+                        <p class="mt-[7px] font-space text-[16px] font-medium text-[#596575]">
+                            Express Courier Specialist
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ==================================
+                 MEMBER 02
+            =================================== -->
+
+                <article class="team-card group min-w-0" data-hovered="false">
+
+                    <div class="team-image relative aspect-[364/443] w-full overflow-hidden rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] rounded-br-[20px] bg-[#eef1f5] [clip-path:polygon(0_0,78%_0,100%_20%,100%_100%,0_100%)]"
+                        data-team-card>
+
+                        <img src="images/team-2.png" alt="Jason Clark"
+                            class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]">
+
+
+                        <!-- Social Icons -->
+                        <div
+                            class="team-social absolute bottom-[28px] left-1/2 z-10 flex -translate-x-1/2 translate-y-4 items-center gap-[8px] opacity-0 transition-all duration-300 group-data-[hovered=true]:translate-y-0 group-data-[hovered=true]:opacity-100">
+
+                            <a href="#" aria-label="Facebook"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+
+                            <a href="#" aria-label="Twitter"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="mt-[25px]">
+
+                        <h3 class="font-rajdhani text-[23px] font-bold leading-[28px] text-[#081426]">
+                            Jason Clark
+                        </h3>
+
+                        <p class="mt-[7px] font-space text-[16px] font-medium text-[#596575]">
+                            Express Courier Specialist
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ==================================
+                 MEMBER 03
+            =================================== -->
+
+                <article class="team-card group min-w-0" data-hovered="false">
+
+                    <div class="team-image relative aspect-[364/443] w-full overflow-hidden rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] rounded-br-[20px] bg-[#eef1f5] [clip-path:polygon(0_0,78%_0,100%_20%,100%_100%,0_100%)]"
+                        data-team-card>
+
+                        <img src="images/team-3.png" alt="Robert Carter"
+                            class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]">
+
+
+                       <!-- Social Icons -->
+                        <div
+                            class="team-social absolute bottom-[28px] left-1/2 z-10 flex -translate-x-1/2 translate-y-4 items-center gap-[8px] opacity-0 transition-all duration-300 group-data-[hovered=true]:translate-y-0 group-data-[hovered=true]:opacity-100">
+
+                            <a href="#" aria-label="Facebook"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+
+                            <a href="#" aria-label="Twitter"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="mt-[25px]">
+
+                        <h3 class="font-rajdhani text-[23px] font-bold leading-[28px] text-[#081426]">
+                            Robert Carter
+                        </h3>
+
+                        <p class="mt-[7px] font-space text-[16px] font-medium text-[#596575]">
+                            Express Courier Specialist
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ==================================
+                 MEMBER 04
+            =================================== -->
+
+                <article class="team-card group min-w-0" data-hovered="false">
+
+                    <div class="team-image relative aspect-[364/443] w-full overflow-hidden rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] rounded-br-[20px] bg-[#eef1f5] [clip-path:polygon(0_0,78%_0,100%_20%,100%_100%,0_100%)]"
+                        data-team-card>
+
+                        <img src="images/team-4.png" alt="Jason Carter"
+                            class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]">
+
+
+                        <!-- Social Icons -->
+                        <div
+                            class="team-social absolute bottom-[28px] left-1/2 z-10 flex -translate-x-1/2 translate-y-4 items-center gap-[8px] opacity-0 transition-all duration-300 group-data-[hovered=true]:translate-y-0 group-data-[hovered=true]:opacity-100">
+
+                            <a href="#" aria-label="Facebook"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-facebook"></i>
+                            </a>
+
+                            <a href="#" aria-label="Twitter"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+
+                            <a href="#" aria-label="LinkedIn"
+                                class="flex h-[44px] w-[44px] items-center justify-center rounded-[8px] bg-white text-[17px] text-[#081426] transition-all duration-300 hover:bg-[#105bf5] hover:text-white">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="mt-[25px]">
+
+                        <h3 class="font-rajdhani text-[23px] font-bold leading-[28px] text-[#081426]">
+                            Jason Carter
+                        </h3>
+
+                        <p class="mt-[7px] font-space text-[16px] font-medium text-[#596575]">
+                            Express Courier Specialist
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+     YOUTUBE VIDEO MODAL
+=========================================== -->
+
+    <div id="aboutVideoModal"
+        class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/80 px-4 py-6 backdrop-blur-sm"
+        role="dialog" aria-modal="true" aria-label="Company introduction video" aria-hidden="true">
+
+        <div class="relative w-full max-w-[950px]">
+
+            <!-- Close Button -->
+            <button type="button" id="aboutVideoClose" aria-label="Close video"
+                class="absolute -right-1 -top-12 flex h-10 w-10 items-center justify-center rounded-full bg-white/15 text-[22px] text-white transition-colors hover:bg-white/30 sm:-right-10 sm:-top-10">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+
+            <!-- Video Container -->
+            <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black shadow-2xl">
+
+                <iframe id="aboutYoutubeFrame" class="absolute inset-0 h-full w-full" src=""
+                    title="Company introduction video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/about.js"></script>
+    <script src="js/testimonial.js"></script>
+    <script src="js/team.js"></script>
+
+</body>
+
+</html>
