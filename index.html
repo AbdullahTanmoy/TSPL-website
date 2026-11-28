@@ -151,17 +151,73 @@
         </div>
 
 
-        <!-- Language -->
-        <div
-            class="ml-auto flex h-full w-[174px] shrink-0 items-center justify-center gap-[13px] border-l border-[#d5d9df] font-sans text-[15px] text-[#777777] 2xl:ml-0 max-[1400px]:w-[120px] max-md:h-[69px] max-md:w-[110px] max-md:gap-2 max-md:text-[13px] max-[480px]:w-[95px]">
+       
+<!-- LANGUAGE SELECTOR -->
+<div class="relative ml-auto border-l" id="languageSelector">
 
-            <span class="flex h-[13px] w-[19px] items-center justify-center bg-[#006a4e]">
-                <span class="h-2 w-2 rounded-full bg-[#f42a41]"></span>
-            </span>
+    <!-- Current Language -->
+    <button
+        type="button"
+        id="languageToggle"
+        class="flex items-center gap-3 text-[#777777] transition-colors duration-300 ml-4"
+    >
 
-            <span>Bangla</span>
+        <span class="text-[18px]" id="currentFlag">🇧🇩</span>
 
-        </div>
+        <span class="font-space text-[14px]" id="currentLanguage">
+            Bangla
+        </span>
+
+        <i class="fa-solid fa-chevron-down text-[12px] transition-transform duration-300"
+           id="languageArrow"></i>
+
+    </button>
+
+
+    <!-- Dropdown -->
+    <div
+        id="languageDropdown"
+        class="absolute right-0 top-full z-[999] mt-3 hidden w-[175px] overflow-hidden rounded-[8px] border border-gray-200 bg-white py-2 shadow-xl"
+    >
+
+        <button type="button" data-lang="bn" data-name="Bangla" data-flag="🇧🇩"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇧🇩 Bangla
+        </button>
+
+        <button type="button" data-lang="en" data-name="English" data-flag="🇬🇧"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇬🇧 English
+        </button>
+
+        <button type="button" data-lang="es" data-name="Spanish" data-flag="🇪🇸"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇪🇸 Spanish
+        </button>
+
+        <button type="button" data-lang="fr" data-name="French" data-flag="🇫🇷"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇫🇷 French
+        </button>
+
+        <button type="button" data-lang="de" data-name="German" data-flag="🇩🇪"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇩🇪 German
+        </button>
+
+        <button type="button" data-lang="ar" data-name="Arabic" data-flag="🇸🇦"
+            class="language-option flex w-full items-center gap-3 px-4 py-2.5 text-left font-space text-[14px] text-[#333] hover:bg-blue-50 hover:text-[#105bf5]">
+            🇸🇦 Arabic
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Hidden Google Translate Element -->
+<div id="google_translate_element" class="hidden"></div>
+
 
     </header>
 
